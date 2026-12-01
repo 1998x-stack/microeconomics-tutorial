@@ -31,7 +31,7 @@
     },
     {
       "id": "numeric-1",
-      "claim": "教学示例：需求 P=12−Q、MC=0，统一定价 P=6、Q=6；12 名消费者支付意愿 12…1 时，分组越细利润越高、消费者剩余越低",
+      "claim": "教学示例：需求 P=12−Q、MC=0，统一定价 P=6、Q=6；12 名消费者支付意愿 12…1 时，分组越细利润越高、消费者剩余越低；分组示例：g=1 利润 42/CS 15、g=2 利润 54/CS 18、g=12 利润 78/CS 0，总剩余 57→72→78",
       "kind": "hypothetical_numeric_model",
       "source_url": null,
       "locator": "docs/chapters/27.html #personalized 与 #lab",

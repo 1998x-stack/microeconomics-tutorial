@@ -13,10 +13,10 @@
     },
     {
       "id": "derivation-1",
-      "claim": "教学示例：五人收入 1、2、3、4、10（合计 20）的洛伦兹曲线下面积 B=0.30，三角形面积 A+B=0.5，故基尼系数 =0.20/0.5=0.40",
+      "claim": "教学示例：五人收入 1、2、3、4、10（合计 20）的洛伦兹曲线下面积 B=0.30，三角形面积 A+B=0.5，故基尼系数 =0.20/0.5=0.40；梯形法 B=0.005+0.020+0.045+0.080+0.150=0.300，A=0.50−0.30=0.20，G=0.40",
       "kind": "hypothetical_numeric_model",
       "source_url": null,
-      "locator": "docs/chapters/22.html #lorenz",
+      "locator": "docs/chapters/22.html #lorenz（含“算一算”梯形法步骤）",
       "status": "derived",
       "notes": "由梯形法计算洛伦兹曲线下面积得到"
     },

@@ -31,10 +31,10 @@
     },
     {
       "id": "numeric-1",
-      "claim": "教学示例：线性系统 N_A=60−5P_A+0.3N_B、N_B=60−8P_B+0.3N_A，T=12，价格分配存在内部最优（P_A≈8、P_B≈4）",
+      "claim": "教学示例：线性系统 N_A=60−5P_A+0.3N_B、N_B=60−8P_B+0.3N_A，T=12，价格分配存在内部最优（P_A≈8、P_B≈4）；并给出对照：两边各收 6 时收入 360，P_A=8、P_B=4 时收入≈399.1",
       "kind": "hypothetical_numeric_model",
       "source_url": null,
-      "locator": "docs/chapters/26.html #lab",
+      "locator": "docs/chapters/26.html #pricing 与 #lab",
       "status": "derived",
       "notes": "由两个线性方程联立求解；假设/教学示例参数，非平台实测数据"
     },

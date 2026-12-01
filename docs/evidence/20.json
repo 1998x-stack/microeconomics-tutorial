@@ -13,10 +13,10 @@
     },
     {
       "id": "derivation-1",
-      "claim": "教学示例：两人对公共物品的边际支付意愿为 12−x 与 8−x，社会边际收益 20−2x；与 MC=8 相等得有效数量 x*=6，而私人供给只到 x=4，存在 2 单位的供给不足",
+      "claim": "教学示例：两人对公共物品的边际支付意愿为 12−x 与 8−x，社会边际收益 20−2x；与 MC=8 相等得有效数量 x*=6，而私人供给只到 x=4，存在 2 单位的供给不足；缺口造成的损失（连续口径）=0.5×(12−8)×2=4",
       "kind": "hypothetical_numeric_model",
       "source_url": null,
-      "locator": "docs/chapters/20.html #public",
+      "locator": "docs/chapters/20.html #public（含“算一算”缺口估值）",
       "status": "derived",
       "notes": "公共物品收益需垂直相加；私人决策只看自身边际收益"
     },

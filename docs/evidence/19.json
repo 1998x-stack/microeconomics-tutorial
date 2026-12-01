@@ -22,10 +22,10 @@
     },
     {
       "id": "derivation-1",
-      "claim": "教学示例：需求 P=100−Q、MPC=20+Q、单位外部成本 20，故 MSC=40+Q；市场均衡 Q=40、P=60，社会最优 Q=30、P=70，无谓损失 =0.5×20×10=100",
+      "claim": "教学示例：需求 P=100−Q、MPC=20+Q、单位外部成本 20，故 MSC=40+Q；市场均衡 Q=40、P=60，社会最优 Q=30、P=70，无谓损失 =0.5×20×10=100；福利分解：市场均衡总福利 800、社会最优 900（消费者剩余+生产者剩余−外部损害），差额 100 即无谓损失",
       "kind": "hypothetical_numeric_model",
       "source_url": null,
-      "locator": "docs/chapters/19.html #negative",
+      "locator": "docs/chapters/19.html #negative（含“算一算”福利账本）",
       "status": "derived",
       "notes": "由需求与私人/社会边际成本联立，以及三角形面积得到"
     },
